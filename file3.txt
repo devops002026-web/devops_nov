@@ -6,4 +6,3 @@ this is a changed file3 on branch2
 
 this is a file3 changed on main branch
 
-this is a cheery pick changes made on branch1
